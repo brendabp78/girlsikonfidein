@@ -1,0 +1,714 @@
+/* FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+
+@font-face {
+    font-family: "MadInk";
+    src: url("../fonts/madink.ttf");
+}
+
+@font-face {
+    font-family: "Ogg";
+    src: url("../fonts/ogg.ttf");
+}
+
+
+/* GENERAL STYLING */
+
+body {
+    margin: 0;
+    background-color: #F5EFC6;
+    color: #231815;
+    font-family: "Outfit", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Ogg", Georgia, serif;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 65px;
+}
+
+h2 {
+    font-size: 45px;
+}
+
+h3 {
+    font-size: 28px;
+}
+
+p {
+    max-width: 65ch;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* LINKS */
+
+a {
+    text-decoration: none;
+}
+
+a:link,
+a:visited {
+    color: #231815;
+}
+
+a:hover,
+a:active {
+    color: #4D0E12;
+}
+
+a:focus {
+    outline: 2px solid #4D0E12;
+}
+
+.tracklist a {
+    text-decoration: underline;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #231815;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header .logo {
+    font-family: "MadInk", Georgia, serif;
+    font-size: 45px;
+    color: #F5EFC6;
+}
+
+header .logo:hover {
+    color: #A5BCD6;
+}
+
+
+/* NAVIGATION */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a:link,
+nav a:visited {
+    color: #F5EFC6;
+}
+
+nav a:hover,
+nav a:active {
+    color: #A5BCD6;
+}
+
+nav a:focus,
+header .logo:focus {
+    outline: 2px solid #A5BCD6;
+}
+
+nav a.active {
+    color: #A5BCD6;
+    border-bottom: 2px solid #A5BCD6;
+}
+
+
+/* BUTTONS */
+
+a.button,
+button {
+    display: inline-block;
+    background-color: #231815;
+    color: #F5EFC6;
+    border: 1px solid #231815;
+    padding: 12px 25px;
+    font-family: "Outfit", Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+a.button:hover,
+button:hover {
+    background-color: #A5BCD6;
+    color: #231815;
+}
+
+a.button:focus,
+button:focus {
+    outline: 2px solid #4D0E12;
+}
+
+a.button:active,
+button:active {
+    background-color: #4D0E12;
+    color: #F5EFC6;
+}
+
+
+/* BACKGROUND VIDEO */
+
+.video-section {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #231815;
+}
+
+.video-section video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* VIDEO TEXT */
+
+.video-text {
+    position: relative;
+    background-color: rgba(35, 24, 21, 0.65);
+    color: #F5EFC6;
+    text-align: center;
+    width: 90%;
+    padding: 50px 20px;
+    box-sizing: border-box;
+}
+
+.video-text h1 {
+    font-family: "MadInk", Georgia, serif;
+    font-size: 7vw;
+    margin: 0 0 25px;
+}
+
+.video-text p {
+    font-size: 22px;
+    max-width: 65ch;
+    margin: 0 auto;
+}
+
+
+/* DOWNWARD ARROW */
+
+.video-text .scroll-arrow {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 90px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #F5EFC6;
+    margin-top: 25px;
+}
+
+.video-text .scroll-arrow:hover {
+    color: #A5BCD6;
+}
+
+.video-text .scroll-arrow:focus {
+    outline: 2px solid #F5EFC6;
+}
+
+
+/* INTRODUCTION SECTIONS */
+
+.intro {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.intro p {
+    margin: 20px auto;
+}
+
+.intro .button {
+    margin-top: 20px;
+}
+
+
+/* TWO COLUMN LAYOUT */
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.two-columns img {
+    width: 100%;
+    display: block;
+}
+
+
+/* MEET THE MEMBERS */
+
+.members {
+    background-color: #A5BCD6;
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.members p {
+    margin: 15px auto;
+}
+
+.member-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+
+/* POLAROID PHOTOGRAPHS */
+
+.member {
+    background-color: #FFFCF5;
+    padding: 15px 15px 25px;
+    border: 1px solid #231815;
+    box-shadow: 5px 5px 0 #231815;
+}
+
+.member img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.member h3 {
+    font-family: "MadInk", Georgia, serif;
+    font-size: 40px;
+    color: #4D0E12;
+    margin: 10px 0;
+}
+
+
+/* ALBUM SECTIONS */
+
+.album-section {
+    padding: 60px 7%;
+}
+
+.album-section h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.album-section h3 {
+    color: #4D0E12;
+}
+
+.album-section .button {
+    margin-top: 15px;
+}
+
+
+/* FEATURED ALBUM ON HOMEPAGE */
+
+.featured {
+    background-color: #FFFCF5;
+}
+
+
+/* LYRIC VIDEO */
+
+.lyric-video {
+    background-color: #231815;
+    color: #F5EFC6;
+    text-align: center;
+    padding: 60px 7%;
+}
+
+.lyric-video h2 {
+    margin-top: 0;
+}
+
+.lyric-video p {
+    margin: 20px auto;
+}
+
+.lyric-video video {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border: 4px solid #F5EFC6;
+    box-sizing: border-box;
+}
+
+
+/* ALBUM LAUNCH */
+
+.album-launch {
+    background-color: #4D0E12;
+    color: #F5EFC6;
+    text-align: center;
+    padding: 50px 30px;
+}
+
+.album-launch h2 {
+    margin-top: 0;
+}
+
+.album-launch p {
+    margin: 15px auto;
+}
+
+
+/* TRACKLIST */
+
+.tracklist-section {
+    background-color: #A5BCD6;
+    padding: 60px 7%;
+}
+
+.tracklist-section h2 {
+    text-align: center;
+}
+
+.tracklist li {
+    padding: 12px;
+    border-bottom: 1px solid #231815;
+}
+
+
+/* MERCHANDISE PAGE */
+
+.shop-intro {
+    background-color: #4D0E12;
+    color: #F5EFC6;
+    text-align: center;
+    padding: 40px;
+}
+
+.shop-intro p {
+    margin: 15px auto;
+}
+
+.shop-section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+
+/* MERCHANDISE GRID */
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.shop-product {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.shop-product img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.shop-product h3 {
+    margin-bottom: 10px;
+}
+
+.shop-product p {
+    margin: 15px auto;
+}
+
+.shop-product .button {
+    margin-top: auto;
+}
+
+.price {
+    font-weight: bold;
+}
+
+
+/* CART PAGE */
+
+.cart-box {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background-color: #FFFCF5;
+    border: 2px solid #231815;
+    text-align: center;
+}
+
+
+/* CART HEADING */
+
+.cart-heading {
+    background-color: #A5BCD6;
+    padding: 25px;
+}
+
+.cart-heading h1 {
+    font-size: 45px;
+    margin: 0;
+}
+
+.cart-heading p {
+    margin: 10px auto;
+}
+
+
+/* ORDER FORM */
+
+.order-form {
+    padding: 30px 20px;
+}
+
+.order-form fieldset {
+    border: 1px solid #231815;
+    margin: 20px 0;
+    padding: 15px;
+    min-width: 0;
+}
+
+.order-form legend {
+    font-family: "Ogg", Georgia, serif;
+    font-size: 24px;
+    padding: 0 10px;
+}
+
+
+/* FORM ROWS */
+
+.form-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+
+/* FORM INPUTS */
+
+.order-form input[type="text"],
+.order-form input[type="email"],
+.order-form select,
+.signup-form input[type="email"] {
+    width: 160px;
+    max-width: 100%;
+    padding: 8px;
+    background-color: white;
+    color: #231815;
+    border: 1px solid #231815;
+    font-family: "Outfit", Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.order-form input[type="checkbox"],
+.order-form input[type="radio"] {
+    margin: 5px;
+}
+
+.order-form input:focus,
+.order-form select:focus {
+    outline: 2px solid #4D0E12;
+}
+
+
+/* ORDER BUTTON */
+
+.order-form button {
+    margin: 20px 0;
+    padding: 12px 35px;
+}
+
+
+/* FORM NOTE */
+
+.note {
+    font-size: 13px;
+    margin: 15px auto;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #231815;
+    color: #F5EFC6;
+    padding: 40px;
+    text-align: center;
+}
+
+footer h2 {
+    font-family: "MadInk", Georgia, serif;
+    font-size: 45px;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+footer p {
+    margin: 15px auto;
+}
+
+footer a:link,
+footer a:visited {
+    color: #F5EFC6;
+}
+
+footer a:hover,
+footer a:active {
+    color: #A5BCD6;
+}
+
+footer a:focus,
+footer input:focus,
+footer button:focus {
+    outline: 2px solid #A5BCD6;
+}
+
+
+/* SOCIAL MEDIA */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    text-decoration: underline;
+}
+
+
+/* NEWSLETTER */
+
+.signup-form {
+    max-width: 350px;
+    margin: 30px auto;
+}
+
+.signup-form label {
+    display: block;
+}
+
+.signup-form input[type="email"] {
+    display: block;
+    width: 100%;
+}
+
+.signup-form button {
+    background-color: #A5BCD6;
+    color: #231815;
+    margin-top: 10px;
+}
+
+.signup-form button:hover {
+    background-color: #F5EFC6;
+}
+
+
+/* COPYRIGHT AND PRIVACY */
+
+.footer-bottom {
+    border-top: 1px solid #F5EFC6;
+    padding-top: 20px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+
+/* SMALLER SCREENS */
+
+@media (max-width: 750px) {
+
+    h1 {
+        font-size: 42px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    header {
+        justify-content: center;
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .video-text h1 {
+        font-size: 10vw;
+    }
+
+    .two-columns,
+    .member-grid,
+    .shop-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member,
+    .shop-product {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .video-section video {
+        display: none;
+    }
+
+}
